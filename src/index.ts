@@ -29,3 +29,5 @@ const result = await resonate.run(
 
 console.log("=== Result ===");
 console.log(JSON.stringify(result, null, 2));
+
+resonate.stop();
